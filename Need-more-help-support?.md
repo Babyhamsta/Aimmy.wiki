@@ -1,0 +1,1 @@
+Join us @ discord.gg/aimmy and create a ticket if you can't figure out your issue.
